@@ -1407,3 +1407,9 @@ Lavoro autonomo sui pezzi 🔴 (gap codice↔wiki) dopo la mappa di completezza:
 - **Owner**: 🛠 Luca (software)
 - **Contenuto**: `OrderDialog` condiviso per gli ordini manuali (stesso risk gate, firmati dall'utente, tracciati in Decisions, il PM informato); filtro autori nella tab Drawings; colonna destra Drawings · Activity; menu ⋯ della watchlist. Q11 riaperta: il grafico è lightweight-charts 5 + lightweight-charts-drawing, non il widget TradingView completo. Regola: la UI si rivolge all'utente ("you"), mai per nome; tavole del canvas aggiornate. Dettaglio in `DECISIONS.md` §8e e §15.
 - **Pagine**: [[system/interface/frontend-module]] · [[artifacts/project-board]].
+
+## [2026-11-30] DESIGN — Markets round 3
+
+- **Owner**: 🛠 Luca (software)
+- **Contenuto**: il grafico è lightweight-charts 5 + lightweight-charts-drawing: toolbar nostra dentro `TVChart` (uguale su Markets e Instrument), quello che manca diventa plugin sul grafico condiviso con gli agenti, 6 strumenti di disegno visibili e gli altri in "More tools". `OrderDialog` disegnato; bottone New order su Instrument. Pannelli inset: esempio su Markets (tweak), poi issue post-MVP. Dettaglio in `DECISIONS.md` §15.
+- **Pagine**: [[system/interface/frontend-module]] · [[artifacts/project-board]].
