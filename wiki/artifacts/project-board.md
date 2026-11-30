@@ -93,6 +93,8 @@ La board è l'unico indice canonico dei prossimi passi; le fasi precedenti nel [
 
 ## 💡 Idee / Post-MVP
 
+- [ ] 🔀 **Indicatori condivisi e tool per crearne di nuovi** — un solo catalogo di indicatori per grafico, Luca e agenti; tool richiamabile da agenti e Luca per creare un indicatore con motivo obbligatorio. Issue cookkie03/ai-fund#44. → [[system/interface/frontend-module#AI Fund Design System e pagine disegnate ex ante — 2026-11-27]]
+
 - [ ] 🛠 **Decisions → pagina di autovalutazione** — far crescere la pagina Decisions in valutazione di trade, decisioni e agenti (meta-valutazione e feedback post-trade per meccanismo di uscita che alimenta le lezioni in `past_context`; Valutatore post-MVP). → [[system/rating-scoring]]
 
 - [ ] 💡 **Sezione Evaluation del cockpit** — da progettare anche a livello di idea: performance del portafoglio e degli agenti, costo per token, evaluation degli agenti specialisti → [[system/interface/frontend-module#Pagine del cockpit — 2026-11-20]]

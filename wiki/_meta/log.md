@@ -1395,3 +1395,9 @@ Lavoro autonomo sui pezzi 🔴 (gap codice↔wiki) dopo la mappa di completezza:
 - **Owner**: 🛠 Luca (software)
 - **Contenuto**: per ogni pagina rimasta un set di domande con raccomandazione applicata al primo draft (desktop e telefono) sul canvas; Luca commenta e risponde. La coda delle task a livello app vive in Agents › Queue. Domande in `DECISIONS.md` §15–19. Renderer locale delle tavole per gli screenshot di verifica.
 - **Pagine**: [[system/interface/frontend-module]] · [[artifacts/project-board]].
+
+## [2026-11-30] DESIGN — Markets, round 1
+
+- **Owner**: 🛠 Luca (software)
+- **Contenuto**: Markets = scorrere watchlist e grafici; ordini completi nel dock di Markets; Decide apre il dialog di Decisions; **ordini manuali** con un dialog condiviso (voce nei popover + bottone su Instrument); tutto ciò che TradingView fa da sé resta a TradingView; indicatori unici condivisi (issue cookkie03/ai-fund#44). Dettaglio in `DECISIONS.md` §15.
+- **Pagine**: [[system/interface/frontend-module]] · [[artifacts/project-board]].
